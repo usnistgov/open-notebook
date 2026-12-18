@@ -1,5 +1,5 @@
 # pylint: disable=unused-argument
-# ruff: file-ignore[unused-function-argument]
+# ruff: file-ignore[unused-function-parameter]
 from __future__ import annotations
 
 from pathlib import Path
